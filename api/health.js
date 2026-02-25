@@ -1,0 +1,1 @@
+export default function handler(req,res){res.status(200).json({status:'ok',repo:'perfect-react-project',timestamp:new Date().toISOString()});}
